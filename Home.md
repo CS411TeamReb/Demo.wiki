@@ -86,8 +86,8 @@ Now let's look at self.postToDB. We can find a function to be executed in the HT
 
 ```json
 data: {
-    "value1": self.value1().toString(),
-    "value2": self.value2().toString()
+    "value1": "some value here replaceable by KO variables",
+    "value2": "some value here replaceable by KO variables"
 }
 ```
 
