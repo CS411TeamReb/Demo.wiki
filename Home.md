@@ -86,8 +86,9 @@ Now let's look at self.postToDB. We can find a function to be executed in the HT
 
 ```json
 data: {
-    "value1": encodeURIComponent(self.value1().toString()),
-    "value2": encodeURIComponent(self.value2().toString()) }
+    "value1": self.value1().toString(),
+    "value2": self.value2().toString()
+}
 ```
 
 This creates a JSON object to be send back with attributes value1, value2 and values for those attributes to be taken from observables. Again, because observables act like functions, you always need parentheses to access their values. encodeURIComponent(...) serves to make sure that the data being passed back is URL safe (like inserting ASCII values for spaces or other URL-unsafe characters).  
