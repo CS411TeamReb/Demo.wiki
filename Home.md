@@ -104,5 +104,14 @@ Knockout has many bindings that can be integrated in different ways into our HTM
 
 If we have an observableArray, such as the one we have for our AwardShow objects, we can do a foreach binding and we can see all of the award shows dynamically populated. Saves code, saves writing, and saves mistakes.  
 
-Within the `<input>` tags, we can see the value binding. When the user types something in that input, its value will automatically update the variable value1 or value2. If you do an evaluation of the variable with Chrome Dev Tools, you can see the change.  
+Within the `<input>` tags, we can see the value binding. When the user types something in that input, its value will automatically update the variable value1 or value2. If you do an evaluation of the variable with Chrome Dev Tools, you can see the change. Let's say you're displaying the value that was inputted in a `<span>` tag or something, you can use a `text` bind to display the value. So value is a write-to binding, text is a read-from binding.  
 
+The click binding used on the button links to a function within our app.js view model that needs to be executed. This is usually the use case for the click binding. If your function requires parameters, you can do the following:  
+
+```javascript
+data-bind="click: function(parameter1 [optional]) { specificFunctionName(parameter1 [could be another observable variable] ...)}"
+```
+
+Every binding we use in the HTML/CSS that we want to link to the KnockoutJS view model, we always include the data-bind attribute on the HTML element. Then, within the attribute, we specify the specific binding type, as well as the function or the variable name tied to it.  
+
+Fin.
